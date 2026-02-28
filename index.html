@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Bugatti</title>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://cdn.tailwindcss.com"></script>
+
+
+
+
+
+
+  <style>
+    .solitaire-font {
+      font-family: 'Great Vibes', cursive;
+    }
+  </style>
+
+</head>
+
+<body class="bg-black text-white overflow-x-hidden ">
+
+  <div>
+
+
+
+
+    <section class="relative h-screen w-full bg-cover bg-center bg-no-repeat 
+    bg-[url('https://bugatti.imgix.net/677aa18a531541bbada6c275/chiron-og.jpg')]">
+
+      <div class="absolute inset-0 bg-black/60"></div>
+
+
+      <header class="absolute top-0 left-0 w-full flex items-center justify-between px-10 py-6 z-20">
+        <div class="flex items-center gap-3 cursor-pointer">
+          <div class="w-6 h-[4px] bg-white"></div>
+          <a href="menu.html"><span class="tracking-widest text-sm">MENU</span></a>
+          
+        </div>
+
+        <h1 class="text-3xl font-semibold tracking-[0.4em]">BUGATTI</h1>
+
+
+
+        <div class="flex items-center gap-3 cursor-pointer">
+          <a class="flex" href="./store.html"> <span class="tracking-widest text-sm">STORE</span> <svg xmlns="http://www.w3.org/2000/svg"
+              class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2 9m12-9l2 9M9 21h6" />
+            </svg></a>
+
+
+        </div>
+      </header>
+
+      <div class="relative z-10 flex flex-col items-center justify-center 
+                h-full text-center px-6">
+
+        <h2 class="text-5xl md:text-7xl font-light tracking-wide mb-6">
+          THE BUGATTI F.K.P. HOMMAGE
+        </h2>
+
+        <p class="text-sm md:text-base tracking-[0.3em] text-gray-300 mb-8">
+          HONORING THE VEYRON AND ITS VISIONARY CREATOR
+        </p>
+
+        <button class="border border-white px-8 py-3 rounded-full 
+                     tracking-widest text-sm hover:bg-white 
+                     hover:text-black transition duration-300">
+          WITNESS THE LEGEND
+        </button>
+
+      </div>
+
+    </section>
+
+
+
+
+    <section class="relative h-screen w-full bg-cover bg-center bg-no-repeat 
+    bg-[url('https://img.championat.com/s/732x488/news/big/t/b/bugatti-brouillard_17545734951594984046.jpg')]">
+
+      <div class="absolute inset-0 bg-black/60"></div>
+
+
+
+
+      <div class="relative z-10 flex flex-col items-center justify-center 
+                h-full text-center px-6">
+
+        <h1 class="solitaire-font text-white text-8xl 
+             drop-shadow-[0_5px_10px_rgba(255,255,255,0.3)]
+             tracking-wide italic">
+          Solitaire
+        </h1>
+
+        <p class="text-sm md:text-base tracking-[0.3em] text-gray-300 mb-8">
+          ROOTED IN TRADITION. BULT TO LEAVE A LEGACY
+        </p>
+
+        <button class="border border-white px-8 py-3 rounded-full 
+                     tracking-widest text-sm hover:bg-white 
+                     hover:text-black transition duration-300">
+          DISCOVER THE PROGRAMME SOLITARE
+        </button>
+
+      </div>
+    </section>
+
+
+<div class="p-16">
+
+
+
+    <h1 class="text-[60px]">LA MAISON BUGATTI</h1>
+    <div class=" flex gap-28">
+
+      <div data-aos="zoom-out-right" class=" flex gap-24">
+
+
+
+        <div class="w-96 overflow-hidden rounded-2xl flex   shadow-lg">
+          <img src="https://www.supercars.net/blog/wp-content/uploads/2022/10/Bugatti-History-returns-home.jpg"
+            class="w-full h-64 object-cover hover:scale-110 transition duration-500 cursor-pointer">
+          <figure class="max-w-sm">
+<h1>bugatti house</h1>
+        </div>
+
+
+
+
+        <div class="w-96 overflow-hidden rounded-2xl flex  shadow-lg">
+          <img
+            src="data:image/jpeg;base64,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"
+            class="w-full h-64 object-cover hover:scale-110 transition duration-500 cursor-pointer">
+        
+        </div>
+
+
+        <div class="w-96 overflow-hidden rounded-2xl flex shadow-lg">
+          <img
+            src="https://www.motorshow.me/uploadImages/ExtImages/images1/Passeport%20Bugatti/03-02-detailed-brake-check-637505582420498277.jpg"
+            class="w-full h-64 object-cover hover:scale-110 transition duration-500 cursor-pointer">
+        </div>
+      </div>
+
+    </div>
+
+
+
+    <div class="flex items-center justify-center min-h-screen bg-black p-8">
+      <div class="max-w-4xl w-full">
+        <h1 data-aos="zoom-out-down"
+          class=" text-white text-4xl md:text-6xl lg:text-7xl font-serif italic tracking-tight leading-tight text-center">
+          “If comparable, it is no longer Bugatti”
+        </h1>
+        <div class="mt-4 h-px bg-gradient-to-r from-transparent via-gray-500 to-transparent opacity-50"></div>
+      </div>
+    </div>
+
+
+<div class="flex justify-center gap-20">
+
+<a href="./bugatti.html">
+      <div class="w-80   overflow-hidden rounded-2xl flex shadow-lg">
+        <img data-aos="zoom-out-right"
+          src="https://media.architecturaldigest.com/photos/66758a12539a07cf706eefaa/16:9/w_2992,h_1683,c_limit/EMBARGO-BUGATTI-World-Premiere-Presskit-Images-26.jpg"
+          class="w-full h-96 object-cover hover:scale-110 transition duration-500 cursor-pointer">
+      </div></a>
+    
+
+
+<a href="./m16.html">
+      <div class="w-80   overflow-hidden rounded-2xl flex shadow-lg">
+        <img data-aos="zoom-out-left"
+          src="https://bugatti-newsroom.imgix.net/a32c5a46-eb09-4a6f-ac28-35622dde9d4d/12%20BUGATTI_Roadster_launch-set?auto=format,compress&cs=srgb&sharp=10&w=380&dpr=2.625"
+          class="w-full h-96 object-cover hover:scale-110 transition duration-500 cursor-pointer">
+      </div>
+</a>
+
+</div>
+<br>
+<div class="flex justify-center gap-40 text-[25px]">
+  <h1 class="flex text-blue-500">BUGATTI TURBOLION</h1>
+  <h1 class="flex text-gray-500">BUGATTI M16 MISTRAL</h1>
+</div>
+
+
+<br><br><br>
+
+
+
+
+
+
+
+
+
+
+
+
+    <br><br>
+
+    <h2 class="text-2xl md:text-3xl font-bold tracking-widest uppercase">
+      Bugatti Sur Mesure
+    </h2>
+
+    <br>
+    <section class="bg-black text-white font-sans min-h-screen flex flex-col md:flex-row">
+
+
+
+      <div class="relative w-full md:w-1/2 rounded-md md:h-auto">
+        <img data-aos="zoom-up"
+          src="https://hdpic.club/uploads/posts/2021-12/1640225886_1-hdpic-club-p-znak-bugatti-1.jpg"
+          alt="Bugatti Sur Mesure Craftsmanship" class="w-full h-96 object-cover rounded-3xl" />
+
+
+
+      </div>
+
+
+      <div class="w-full md:w-1/2 p-8 md:p-16 flex flex-col justify-center space-y-8">
+
+        <div>
+
+          <p data-aos="zoom-out-left" class="text-gray-400 text-sm mt-2 italic">
+            The pinnacle of automotive engineering and ultra-luxury lifestyle.
+          </p>
+        </div>
+
+        <h1
+          class="text-4xl md:text-6xl font-light leading-tight tracking-tighter uppercase border-t border-gray-800 pt-8">
+          Heritage, <br />
+          Craftsmanship and <br />
+          Innovation
+        </h1>
+
+
+        <p class="text-gray-400 max-w-md leading-relaxed text-sm">
+          At BUGATTI, we translate our customers' visions to create unique pieces of personalized automotive art.
+        </p>
+
+
+        <a href="#"
+          class="inline-block text-xs font-bold tracking-[0.2em] uppercase border-b border-white pb-1 w-fit hover:text-gray-400 hover:border-gray-400 transition-colors">
+          <h1>Learn more about Sur Mesure</h1>
+        </a>
+      </div>
+    </section>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer class="bg-black text-[#9a9a9a] py-16 px-8 font-sans uppercase text-[10px] tracking-widest">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-16">
+
+
+          <div>
+            <h3 class="text-white mb-6 text-[11px] font-bold">Hyper Sports Cars</h3>
+            <ul class="space-y-3">
+              <li><a href="#" class="hover:text-white transition-colors">Tourbillon</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">W16 Mistral</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Bolide</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Chiron</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">La Voiture Noire</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Divo</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Centodieci</a></li>
+            </ul>
+          </div>
+
+
+          <div>
+            <h3 class="text-white mb-6 text-[11px] font-bold">La Marque</h3>
+            <ul class="space-y-3">
+              <li><a href="#" class="hover:text-white transition-colors">Discover BUGATTI</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Newsroom</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Classic Icons</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Historic Models</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Racing Legends</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Les Patrons</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">La Maison Pur Sang</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Sur Mesure</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Dealer Finder</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Contact</a></li>
+            </ul>
+          </div>
+
+
+          <div>
+            <h3 class="text-white mb-6 text-[11px] font-bold">Lifestyle</h3>
+            <ul class="space-y-3">
+              <li><a href="#" class="hover:text-white transition-colors">Art of Living</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Apparel & Accessories</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Watches & Jewellery</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Collectibles & Model Cars</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Store</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-white mb-6 text-[11px] font-bold">Customer Service</h3>
+            <ul class="space-y-3">
+              <li><a href="#" class="hover:text-white transition-colors">Individual Service and Contact</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Maintenance</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Service Partner Network</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Passeport Tranquillité</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Warranty</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Roadside Assistance</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">Genuine Parts</a></li>
+              <li><a href="#" class="hover:text-white transition-colors">BUGATTI Accessories</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border-t border-zinc-800 pt-8 flex flex-col md:flex-row justify-between items-start gap-8">
+          <div class="space-y-4">
+            <p class="text-white">© 2026 BUGATTI AUTOMOBILES S.A.S.</p>
+            <div class="flex flex-wrap gap-x-6 gap-y-2">
+              <a href="#" class="hover:text-white">Legal Notice</a>
+              <a href="#" class="hover:text-white">Privacy Policy</a>
+              <a href="#" class="hover:text-white">Cookie Policy</a>
+              <a href="#" class="hover:text-white">Privacy Settings</a>
+              <a href="#" class="hover:text-white">Compliance & Whistleblower</a>
+              <a href="#" class="hover:text-white">Fuel Consumption</a>
+              <a href="#" class="hover:text-white">Modern Slavery Statement</a>
+              <a href="#" class="hover:text-white">Gender Equality Index</a>
+            </div>
+
+
+
+          </div>
+
+
+          <div class="md:text-right">
+            <h3 class="text-white mb-4 text-[11px] font-bold">Language</h3>
+            <div class="flex gap-4">
+              <button class="text-white border-b border-white pb-1">English</button>
+              <button class="hover:text-white transition-colors pb-1">Français</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+
+
+
+
+    <div class="flex text-[389px] justify-center text-black ">
+      <h1 class="flex hover:text-gray-600">B</h1>
+      <h1 class="flex hover:text-gray-600">U</h1>
+      <h1 class="flex hover:text-gray-600">G</h1>
+      <h1 class="flex hover:text-gray-600">A</h1>
+      <h1 class="flex hover:text-gray-600">T</h1>
+      <h1 class="flex hover:text-gray-600">T</h1>
+      <h1 class="flex hover:text-gray-600">I</h1>
+
+
+
+    </div>
+
+  </div>
+
+
+
+
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+  <script src="/path/to/parallax.js"></script>
+
+
+</body>
+
+</html>
